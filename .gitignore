@@ -1,0 +1,9 @@
+# Git Ignore File
+
+/node_modules
+/public/build
+/public/storage
+/vendor
+.env
+.DS_Store
+*.log

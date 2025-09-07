@@ -1,0 +1,16 @@
+@import "bootstrap/scss/bootstrap";
+
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+@import "sidebar";
+
+@import "cards";
+
+html,
+body {
+    overflow-x: hidden;
+}
+.content-wrapper {
+    background-color: #f8f9fa;
+    min-width: 0;
+}
